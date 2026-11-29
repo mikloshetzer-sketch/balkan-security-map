@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-11-15T13:01:03Z",
+  "generated_utc": "2026-11-29T12:51:07Z",
   "config": {
     "min_sources_per_country": 3,
     "max_poll_age_days": 365,
@@ -8,12 +8,133 @@
     "flat_threshold": 1.0
   },
   "summary": {
-    "country_count": 3,
+    "country_count": 4,
     "countries_ready_for_display": 2,
-    "countries_not_ready_for_display": 1,
-    "total_poll_entries": 21
+    "countries_not_ready_for_display": 2,
+    "total_poll_entries": 22
   },
   "countries": [
+    {
+      "country": "Albania",
+      "status": {
+        "ready_for_display": false,
+        "readiness_reason": "1 distinct source(s) within 365 days; minimum required: 3",
+        "distinct_source_count": 1,
+        "distinct_sources": [
+          "notosondaggi_syri_tv"
+        ],
+        "fresh_poll_count": 1,
+        "max_poll_age_days": 365,
+        "latest_poll_date": "2026-10-27"
+      },
+      "leader": {
+        "party": "Socialist Party",
+        "weighted_average": 42.0,
+        "simple_average": 42.0,
+        "trend_direction": "unknown"
+      },
+      "parties": [
+        {
+          "party": "Socialist Party",
+          "simple_average": 42.0,
+          "weighted_average": 42.0,
+          "poll_count": 1,
+          "source_count": 1,
+          "sources": [
+            "notosondaggi_syri_tv"
+          ],
+          "trend": {
+            "direction": "unknown",
+            "delta": null,
+            "recent_average": null,
+            "older_average": null
+          }
+        },
+        {
+          "party": "Democratic Party - ASHM",
+          "simple_average": 37.5,
+          "weighted_average": 37.5,
+          "poll_count": 1,
+          "source_count": 1,
+          "sources": [
+            "notosondaggi_syri_tv"
+          ],
+          "trend": {
+            "direction": "unknown",
+            "delta": null,
+            "recent_average": null,
+            "older_average": null
+          }
+        },
+        {
+          "party": "Polling dates",
+          "simple_average": 18.0,
+          "weighted_average": 18.0,
+          "poll_count": 1,
+          "source_count": 1,
+          "sources": [
+            "notosondaggi_syri_tv"
+          ],
+          "trend": {
+            "direction": "unknown",
+            "delta": null,
+            "recent_average": null,
+            "older_average": null
+          }
+        },
+        {
+          "party": "Opportunity Party",
+          "simple_average": 6.0,
+          "weighted_average": 6.0,
+          "poll_count": 1,
+          "source_count": 1,
+          "sources": [
+            "notosondaggi_syri_tv"
+          ],
+          "trend": {
+            "direction": "unknown",
+            "delta": null,
+            "recent_average": null,
+            "older_average": null
+          }
+        },
+        {
+          "party": "Margin of error",
+          "simple_average": 3.3,
+          "weighted_average": 3.3,
+          "poll_count": 1,
+          "source_count": 1,
+          "sources": [
+            "notosondaggi_syri_tv"
+          ],
+          "trend": {
+            "direction": "unknown",
+            "delta": null,
+            "recent_average": null,
+            "older_average": null
+          }
+        }
+      ],
+      "polls_used": [
+        {
+          "date": "2026-10-27",
+          "source": "Notosondaggi + Syri TV",
+          "source_id": "notosondaggi_syri_tv",
+          "sample_size": 2000,
+          "fieldwork_start": null,
+          "fieldwork_end": null,
+          "import_method": "manual_csv",
+          "raw_file": "docs/data/manual_polls/albania_auto.csv",
+          "parties": {
+            "Democratic Party - ASHM": 37.5,
+            "Margin of error": 3.3,
+            "Opportunity Party": 6.0,
+            "Polling dates": 18.0,
+            "Socialist Party": 42.0
+          }
+        }
+      ]
+    },
     {
       "country": "Bulgaria",
       "status": {
@@ -80,8 +201,8 @@
         },
         {
           "party": "PP",
-          "simple_average": 10.95,
-          "weighted_average": 12.15,
+          "simple_average": 11.3,
+          "weighted_average": 12.36,
           "poll_count": 6,
           "source_count": 5,
           "sources": [
@@ -100,8 +221,8 @@
         },
         {
           "party": "DB",
-          "simple_average": 7.05,
-          "weighted_average": 6.95,
+          "simple_average": 7.43,
+          "weighted_average": 7.17,
           "poll_count": 6,
           "source_count": 5,
           "sources": [
@@ -120,8 +241,8 @@
         },
         {
           "party": "Vaz.",
-          "simple_average": 5.62,
-          "weighted_average": 5.63,
+          "simple_average": 6.2,
+          "weighted_average": 6.22,
           "poll_count": 5,
           "source_count": 5,
           "sources": [
@@ -162,6 +283,24 @@
           "party": "MECh",
           "simple_average": 3.07,
           "weighted_average": 3.1,
+          "poll_count": 3,
+          "source_count": 3,
+          "sources": [
+            "gallup",
+            "gallup_international",
+            "trend"
+          ],
+          "trend": {
+            "direction": "unknown",
+            "delta": null,
+            "recent_average": null,
+            "older_average": null
+          }
+        },
+        {
+          "party": "Veli.",
+          "simple_average": 2.63,
+          "weighted_average": 2.64,
           "poll_count": 3,
           "source_count": 3,
           "sources": [
@@ -229,7 +368,8 @@
             "MECh": 2.2,
             "PB": 44.4,
             "PP": 8.0,
-            "Vaz.": 5.0
+            "Vaz.": 5.0,
+            "Veli.": 2.3
           }
         },
         {
@@ -248,7 +388,8 @@
             "MECh": 3.2,
             "PB": 35.6,
             "PP": 12.3,
-            "Vaz.": 6.3
+            "Vaz.": 6.3,
+            "Veli.": 2.7
           }
         },
         {
@@ -261,7 +402,7 @@
           "import_method": "manual_csv",
           "raw_file": "docs/data/manual_polls/bulgaria_auto.csv",
           "parties": {
-            "DB": 8.8,
+            "DB": 10.7,
             "DPS": 6.5,
             "GERB–SDS": 15.5,
             "PB": 46.3,
@@ -279,13 +420,14 @@
           "import_method": "manual_csv",
           "raw_file": "docs/data/manual_polls/bulgaria_auto.csv",
           "parties": {
-            "DB": 6.5,
+            "DB": 6.9,
             "DPS": 6.2,
             "GERB–SDS": 14.2,
             "MECh": 3.8,
             "PB": 40.8,
-            "PP": 7.6,
-            "Vaz.": 5.7
+            "PP": 9.7,
+            "Vaz.": 8.6,
+            "Veli.": 2.9
           }
         }
       ]
@@ -347,8 +489,8 @@
         },
         {
           "party": "Možemo",
-          "simple_average": 12.95,
-          "weighted_average": 12.43,
+          "simple_average": 13.05,
+          "weighted_average": 12.47,
           "poll_count": 4,
           "source_count": 2,
           "sources": [
@@ -357,15 +499,15 @@
           ],
           "trend": {
             "direction": "down",
-            "delta": -1.6,
+            "delta": -1.8,
             "recent_average": 12.15,
-            "older_average": 13.75
+            "older_average": 13.95
           }
         },
         {
           "party": "Most",
-          "simple_average": 8.77,
-          "weighted_average": 8.02,
+          "simple_average": 8.88,
+          "weighted_average": 8.05,
           "poll_count": 4,
           "source_count": 2,
           "sources": [
@@ -374,15 +516,15 @@
           ],
           "trend": {
             "direction": "down",
-            "delta": -2.35,
+            "delta": -2.55,
             "recent_average": 7.6,
-            "older_average": 9.95
+            "older_average": 10.15
           }
         },
         {
           "party": "DP",
-          "simple_average": 2.55,
-          "weighted_average": 2.55,
+          "simple_average": 2.62,
+          "weighted_average": 2.58,
           "poll_count": 4,
           "source_count": 2,
           "sources": [
@@ -391,15 +533,15 @@
           ],
           "trend": {
             "direction": "flat",
-            "delta": -0.1,
+            "delta": -0.25,
             "recent_average": 2.5,
-            "older_average": 2.6
+            "older_average": 2.75
           }
         },
         {
           "party": "DOMiNO",
-          "simple_average": 1.58,
-          "weighted_average": 1.45,
+          "simple_average": 1.6,
+          "weighted_average": 1.46,
           "poll_count": 4,
           "source_count": 2,
           "sources": [
@@ -408,9 +550,9 @@
           ],
           "trend": {
             "direction": "flat",
-            "delta": -0.45,
+            "delta": -0.5,
             "recent_average": 1.35,
-            "older_average": 1.8
+            "older_average": 1.85
           }
         },
         {
@@ -449,8 +591,8 @@
         },
         {
           "party": "PiP",
-          "simple_average": 1.25,
-          "weighted_average": 1.05,
+          "simple_average": 1.32,
+          "weighted_average": 1.08,
           "poll_count": 4,
           "source_count": 2,
           "sources": [
@@ -459,9 +601,9 @@
           ],
           "trend": {
             "direction": "flat",
-            "delta": -0.6,
+            "delta": -0.75,
             "recent_average": 0.95,
-            "older_average": 1.55
+            "older_average": 1.7
           }
         },
         {
@@ -499,7 +641,7 @@
         },
         {
           "party": "NPS",
-          "simple_average": 0.65,
+          "simple_average": 0.68,
           "weighted_average": 0.6,
           "poll_count": 4,
           "source_count": 2,
@@ -509,15 +651,15 @@
           ],
           "trend": {
             "direction": "flat",
-            "delta": -0.1,
+            "delta": -0.15,
             "recent_average": 0.6,
-            "older_average": 0.7
+            "older_average": 0.75
           }
         },
         {
           "party": "HSS",
-          "simple_average": 0.65,
-          "weighted_average": 0.52,
+          "simple_average": 0.7,
+          "weighted_average": 0.54,
           "poll_count": 4,
           "source_count": 2,
           "sources": [
@@ -526,9 +668,9 @@
           ],
           "trend": {
             "direction": "flat",
-            "delta": -0.4,
+            "delta": -0.5,
             "recent_average": 0.45,
-            "older_average": 0.85
+            "older_average": 0.95
           }
         },
         {
@@ -611,14 +753,14 @@
           "parties": {
             "Centar": 1.2,
             "DOMiNO": 2.1,
-            "DP": 2.8,
+            "DP": 3.1,
             "HDZ": 28.6,
             "HS": 2.2,
-            "HSS": 1.0,
+            "HSS": 1.2,
             "IDS": 1.7,
-            "Most": 10.1,
-            "Možemo": 13.7,
-            "NPS": 0.4,
+            "Most": 10.5,
+            "Možemo": 14.1,
+            "NPS": 0.5,
             "PiP": 1.9,
             "SDP": 21.2
           }
@@ -634,7 +776,7 @@
           "raw_file": "docs/data/manual_polls/croatia_auto.csv",
           "parties": {
             "Centar": 1.2,
-            "DOMiNO": 1.5,
+            "DOMiNO": 1.6,
             "DP": 2.4,
             "Fokus": 0.5,
             "HDZ": 30.6,
@@ -644,7 +786,7 @@
             "Most": 9.8,
             "Možemo": 13.8,
             "NPS": 1.0,
-            "PiP": 1.2,
+            "PiP": 1.5,
             "Responses": 1.3,
             "SDP": 23.1
           }
