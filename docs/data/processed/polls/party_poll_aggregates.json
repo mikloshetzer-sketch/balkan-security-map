@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-11-29T14:38:38Z",
+  "generated_utc": "2026-12-01T22:07:24Z",
   "config": {
     "min_sources_per_country": 3,
     "max_poll_age_days": 365,
@@ -11,36 +11,38 @@
     "country_count": 4,
     "countries_ready_for_display": 2,
     "countries_not_ready_for_display": 2,
-    "total_poll_entries": 22
+    "total_poll_entries": 23
   },
   "countries": [
     {
       "country": "Albania",
       "status": {
         "ready_for_display": false,
-        "readiness_reason": "1 distinct source(s) within 365 days; minimum required: 3",
-        "distinct_source_count": 1,
+        "readiness_reason": "2 distinct source(s) within 365 days; minimum required: 3",
+        "distinct_source_count": 2,
         "distinct_sources": [
+          "ipsos_ditar_al",
           "notosondaggi_syri_tv"
         ],
-        "fresh_poll_count": 1,
+        "fresh_poll_count": 2,
         "max_poll_age_days": 365,
-        "latest_poll_date": "2026-10-27"
+        "latest_poll_date": "2026-11-16"
       },
       "leader": {
         "party": "Socialist Party",
-        "weighted_average": 42.0,
-        "simple_average": 42.0,
+        "weighted_average": 36.22,
+        "simple_average": 35.9,
         "trend_direction": "unknown"
       },
       "parties": [
         {
           "party": "Socialist Party",
-          "simple_average": 42.0,
-          "weighted_average": 42.0,
-          "poll_count": 1,
-          "source_count": 1,
+          "simple_average": 35.9,
+          "weighted_average": 36.22,
+          "poll_count": 2,
+          "source_count": 2,
           "sources": [
+            "ipsos_ditar_al",
             "notosondaggi_syri_tv"
           ],
           "trend": {
@@ -52,11 +54,12 @@
         },
         {
           "party": "Democratic Party - ASHM",
-          "simple_average": 37.5,
-          "weighted_average": 37.5,
-          "poll_count": 1,
-          "source_count": 1,
+          "simple_average": 28.9,
+          "weighted_average": 29.36,
+          "poll_count": 2,
+          "source_count": 2,
           "sources": [
+            "ipsos_ditar_al",
             "notosondaggi_syri_tv"
           ],
           "trend": {
@@ -68,11 +71,12 @@
         },
         {
           "party": "Polling dates",
-          "simple_average": 18.0,
-          "weighted_average": 18.0,
-          "poll_count": 1,
-          "source_count": 1,
+          "simple_average": 24.0,
+          "weighted_average": 23.68,
+          "poll_count": 2,
+          "source_count": 2,
           "sources": [
+            "ipsos_ditar_al",
             "notosondaggi_syri_tv"
           ],
           "trend": {
@@ -84,11 +88,12 @@
         },
         {
           "party": "Opportunity Party",
-          "simple_average": 6.0,
-          "weighted_average": 6.0,
-          "poll_count": 1,
-          "source_count": 1,
+          "simple_average": 11.7,
+          "weighted_average": 11.4,
+          "poll_count": 2,
+          "source_count": 2,
           "sources": [
+            "ipsos_ditar_al",
             "notosondaggi_syri_tv"
           ],
           "trend": {
@@ -116,6 +121,22 @@
         }
       ],
       "polls_used": [
+        {
+          "date": "2026-11-16",
+          "source": "IPSOS + Ditar.al",
+          "source_id": "ipsos_ditar_al",
+          "sample_size": 1019,
+          "fieldwork_start": null,
+          "fieldwork_end": null,
+          "import_method": "manual_csv",
+          "raw_file": "docs/data/manual_polls/albania_auto.csv",
+          "parties": {
+            "Democratic Party - ASHM": 20.3,
+            "Opportunity Party": 17.4,
+            "Polling dates": 30.0,
+            "Socialist Party": 29.8
+          }
+        },
         {
           "date": "2026-10-27",
           "source": "Notosondaggi + Syri TV",
