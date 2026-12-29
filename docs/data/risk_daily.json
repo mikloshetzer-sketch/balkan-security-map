@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-29T11:08:18Z",
+  "generated_utc": "2026-12-29T18:54:56Z",
   "method_version": "risk_snapshot_v2_2_rss_integrated",
   "sources": {
     "gdelt_geo": true,
@@ -10,9 +10,9 @@
   },
   "region": {
     "overall": "elevated",
-    "overall_score": 0.948,
+    "overall_score": 1.001,
     "confidence": "medium",
-    "confidence_value": 0.589,
+    "confidence_value": 0.591,
     "dimensions": {
       "political": "elevated",
       "military": "normal",
@@ -22,14 +22,22 @@
       "infrastructure": "normal"
     },
     "dimension_scores": {
-      "political": 1.694,
-      "military": 0.006,
-      "policing": 0.006,
-      "migration": 0.003,
-      "social": 0.014,
-      "infrastructure": 0.008
+      "political": 1.771,
+      "military": 0.018,
+      "policing": 0.0,
+      "migration": 0.0,
+      "social": 0.025,
+      "infrastructure": 0.015
     },
     "watchlist": [
+      {
+        "country": "Turkey",
+        "overall": "elevated",
+        "overall_score": 1.217,
+        "drivers": [
+          "unknown"
+        ]
+      },
       {
         "country": "Bulgaria",
         "overall": "elevated",
@@ -39,17 +47,9 @@
         ]
       },
       {
-        "country": "Turkey",
-        "overall": "elevated",
-        "overall_score": 1.125,
-        "drivers": [
-          "unknown"
-        ]
-      },
-      {
         "country": "Hungary",
         "overall": "elevated",
-        "overall_score": 1.111,
+        "overall_score": 1.143,
         "drivers": [
           "unknown"
         ]
@@ -57,7 +57,7 @@
       {
         "country": "Kosovo",
         "overall": "elevated",
-        "overall_score": 1.037,
+        "overall_score": 1.107,
         "drivers": [
           "unknown"
         ]
@@ -65,7 +65,7 @@
       {
         "country": "Croatia",
         "overall": "elevated",
-        "overall_score": 0.807,
+        "overall_score": 0.852,
         "drivers": [
           "unknown"
         ]
@@ -73,15 +73,15 @@
     ],
     "top_drivers": [
       "unknown",
-      "protest",
-      "deescalation"
+      "explosion",
+      "shooting"
     ]
   },
   "countries": [
     {
       "country": "Greece",
       "overall": "normal",
-      "overall_score": 1.789,
+      "overall_score": 1.824,
       "confidence": "medium",
       "confidence_value": 0.591,
       "dimensions": {
@@ -93,7 +93,7 @@
         "infrastructure": "normal"
       },
       "dimension_scores": {
-        "political": 3.082,
+        "political": 3.134,
         "military": 0.0,
         "policing": 0.0,
         "migration": 0.0,
@@ -103,8 +103,8 @@
       "drivers": [
         "unknown"
       ],
-      "incident_count": 161,
-      "recent_incident_count": 27,
+      "incident_count": 164,
+      "recent_incident_count": 30,
       "top_incidents": [
         {
           "time": "2026-12-29T00:00:00Z",
@@ -161,7 +161,7 @@
     {
       "country": "Romania",
       "overall": "normal",
-      "overall_score": 1.651,
+      "overall_score": 1.766,
       "confidence": "medium",
       "confidence_value": 0.59,
       "dimensions": {
@@ -173,7 +173,7 @@
         "infrastructure": "normal"
       },
       "dimension_scores": {
-        "political": 2.874,
+        "political": 3.047,
         "military": 0.0,
         "policing": 0.0,
         "migration": 0.0,
@@ -183,29 +183,9 @@
       "drivers": [
         "unknown"
       ],
-      "incident_count": 158,
-      "recent_incident_count": 17,
+      "incident_count": 166,
+      "recent_incident_count": 25,
       "top_incidents": [
-        {
-          "time": "2026-12-29T00:00:00Z",
-          "title": "Romania",
-          "event_type": "unknown",
-          "score": 0.178,
-          "source": "GDELT",
-          "dimensions": [
-            "political"
-          ]
-        },
-        {
-          "time": "2026-12-29T00:00:00Z",
-          "title": "Romania",
-          "event_type": "unknown",
-          "score": 0.178,
-          "source": "GDELT",
-          "dimensions": [
-            "political"
-          ]
-        },
         {
           "time": "2026-12-29T00:00:00Z",
           "title": "Romania",
@@ -228,7 +208,27 @@
         },
         {
           "time": "2026-12-29T00:00:00Z",
-          "title": "Moinesti, Romania (general), Romania",
+          "title": "Romania",
+          "event_type": "unknown",
+          "score": 0.178,
+          "source": "GDELT",
+          "dimensions": [
+            "political"
+          ]
+        },
+        {
+          "time": "2026-12-29T00:00:00Z",
+          "title": "Romania",
+          "event_type": "unknown",
+          "score": 0.178,
+          "source": "GDELT",
+          "dimensions": [
+            "political"
+          ]
+        },
+        {
+          "time": "2026-12-29T00:00:00Z",
+          "title": "Neamt, Neamt, Romania",
           "event_type": "unknown",
           "score": 0.178,
           "source": "GDELT",
@@ -241,7 +241,7 @@
     {
       "country": "Albania",
       "overall": "normal",
-      "overall_score": 1.488,
+      "overall_score": 1.565,
       "confidence": "medium",
       "confidence_value": 0.59,
       "dimensions": {
@@ -253,7 +253,7 @@
         "infrastructure": "normal"
       },
       "dimension_scores": {
-        "political": 2.624,
+        "political": 2.744,
         "military": 0.0,
         "policing": 0.0,
         "migration": 0.0,
@@ -263,12 +263,22 @@
       "drivers": [
         "unknown"
       ],
-      "incident_count": 113,
-      "recent_incident_count": 12,
+      "incident_count": 117,
+      "recent_incident_count": 16,
       "top_incidents": [
         {
           "time": "2026-12-29T00:00:00Z",
           "title": "Albania",
+          "event_type": "unknown",
+          "score": 0.178,
+          "source": "GDELT",
+          "dimensions": [
+            "political"
+          ]
+        },
+        {
+          "time": "2026-12-29T00:00:00Z",
+          "title": "Tirana, Tirane, Albania",
           "event_type": "unknown",
           "score": 0.178,
           "source": "GDELT",
@@ -287,30 +297,100 @@
           ]
         },
         {
-          "time": "2026-12-28T00:00:00Z",
+          "time": "2026-12-29T00:00:00Z",
           "title": "Albania",
           "event_type": "unknown",
-          "score": 0.125,
+          "score": 0.178,
           "source": "GDELT",
           "dimensions": [
             "political"
           ]
         },
         {
-          "time": "2026-12-28T00:00:00Z",
-          "title": "Tirana, Tirane, Albania",
+          "time": "2026-12-29T00:00:00Z",
+          "title": "Pogradec, Qarku Korce, Albania",
           "event_type": "unknown",
-          "score": 0.125,
+          "score": 0.178,
+          "source": "GDELT",
+          "dimensions": [
+            "political"
+          ]
+        }
+      ]
+    },
+    {
+      "country": "Turkey",
+      "overall": "elevated",
+      "overall_score": 1.217,
+      "confidence": "medium",
+      "confidence_value": 0.592,
+      "dimensions": {
+        "political": "elevated",
+        "military": "normal",
+        "policing": "normal",
+        "migration": "normal",
+        "social": "normal",
+        "infrastructure": "normal"
+      },
+      "dimension_scores": {
+        "political": 2.179,
+        "military": 0.0,
+        "policing": 0.0,
+        "migration": 0.0,
+        "social": 0.0,
+        "infrastructure": 0.056
+      },
+      "drivers": [
+        "unknown"
+      ],
+      "incident_count": 76,
+      "recent_incident_count": 12,
+      "top_incidents": [
+        {
+          "time": "2026-12-29T00:00:00Z",
+          "title": "Yalova, Yalova, Turkey",
+          "event_type": "unknown",
+          "score": 0.178,
           "source": "GDELT",
           "dimensions": [
             "political"
           ]
         },
         {
-          "time": "2026-12-28T00:00:00Z",
-          "title": "Kavaj, Tirane, Albania",
+          "time": "2026-12-29T00:00:00Z",
+          "title": "Yalova, Yalova, Turkey",
           "event_type": "unknown",
-          "score": 0.125,
+          "score": 0.178,
+          "source": "GDELT",
+          "dimensions": [
+            "political"
+          ]
+        },
+        {
+          "time": "2026-12-29T00:00:00Z",
+          "title": "Pendik, Istanbul, Turkey",
+          "event_type": "unknown",
+          "score": 0.178,
+          "source": "GDELT",
+          "dimensions": [
+            "political"
+          ]
+        },
+        {
+          "time": "2026-12-29T00:00:00Z",
+          "title": "Bursa, Bursa, Turkey",
+          "event_type": "unknown",
+          "score": 0.178,
+          "source": "GDELT",
+          "dimensions": [
+            "political"
+          ]
+        },
+        {
+          "time": "2026-12-29T00:00:00Z",
+          "title": "Incirliova, Aydin, Turkey",
+          "event_type": "unknown",
+          "score": 0.178,
           "source": "GDELT",
           "dimensions": [
             "political"
@@ -399,89 +479,9 @@
       ]
     },
     {
-      "country": "Turkey",
-      "overall": "elevated",
-      "overall_score": 1.125,
-      "confidence": "medium",
-      "confidence_value": 0.593,
-      "dimensions": {
-        "political": "elevated",
-        "military": "normal",
-        "policing": "normal",
-        "migration": "normal",
-        "social": "normal",
-        "infrastructure": "normal"
-      },
-      "dimension_scores": {
-        "political": 2.025,
-        "military": 0.0,
-        "policing": 0.0,
-        "migration": 0.0,
-        "social": 0.0,
-        "infrastructure": 0.056
-      },
-      "drivers": [
-        "unknown"
-      ],
-      "incident_count": 73,
-      "recent_incident_count": 9,
-      "top_incidents": [
-        {
-          "time": "2026-12-29T00:00:00Z",
-          "title": "Yalova, Yalova, Turkey",
-          "event_type": "unknown",
-          "score": 0.178,
-          "source": "GDELT",
-          "dimensions": [
-            "political"
-          ]
-        },
-        {
-          "time": "2026-12-29T00:00:00Z",
-          "title": "Yalova, Yalova, Turkey",
-          "event_type": "unknown",
-          "score": 0.178,
-          "source": "GDELT",
-          "dimensions": [
-            "political"
-          ]
-        },
-        {
-          "time": "2026-12-28T00:00:00Z",
-          "title": "Smyrna, Izmir, Turkey",
-          "event_type": "unknown",
-          "score": 0.125,
-          "source": "GDELT",
-          "dimensions": [
-            "political"
-          ]
-        },
-        {
-          "time": "2026-12-28T00:00:00Z",
-          "title": "Azmir, Izmir, Turkey",
-          "event_type": "unknown",
-          "score": 0.125,
-          "source": "GDELT",
-          "dimensions": [
-            "political"
-          ]
-        },
-        {
-          "time": "2026-12-28T00:00:00Z",
-          "title": "Izmir, Izmir, Turkey",
-          "event_type": "unknown",
-          "score": 0.125,
-          "source": "GDELT",
-          "dimensions": [
-            "political"
-          ]
-        }
-      ]
-    },
-    {
       "country": "Hungary",
       "overall": "elevated",
-      "overall_score": 1.111,
+      "overall_score": 1.143,
       "confidence": "medium",
       "confidence_value": 0.59,
       "dimensions": {
@@ -493,7 +493,7 @@
         "infrastructure": "normal"
       },
       "dimension_scores": {
-        "political": 2.019,
+        "political": 2.073,
         "military": 0.0,
         "policing": 0.0,
         "migration": 0.0,
@@ -503,11 +503,21 @@
       "drivers": [
         "unknown"
       ],
-      "incident_count": 64,
-      "recent_incident_count": 7,
+      "incident_count": 65,
+      "recent_incident_count": 8,
       "top_incidents": [
         {
           "time": "2026-12-29T00:00:00Z",
+          "title": "Budapest, Budapest, Hungary",
+          "event_type": "unknown",
+          "score": 0.178,
+          "source": "GDELT",
+          "dimensions": [
+            "political"
+          ]
+        },
+        {
+          "time": "2026-12-29T00:00:00Z",
           "title": "Hungary",
           "event_type": "unknown",
           "score": 0.178,
@@ -538,19 +548,9 @@
         },
         {
           "time": "2026-12-29T00:00:00Z",
-          "title": "Budapest, Budapest, Hungary",
+          "title": "Somogy County, Somogy, Hungary",
           "event_type": "unknown",
           "score": 0.178,
-          "source": "GDELT",
-          "dimensions": [
-            "political"
-          ]
-        },
-        {
-          "time": "2026-12-28T00:00:00Z",
-          "title": "Hungary",
-          "event_type": "unknown",
-          "score": 0.125,
           "source": "GDELT",
           "dimensions": [
             "political"
@@ -561,7 +561,7 @@
     {
       "country": "Kosovo",
       "overall": "elevated",
-      "overall_score": 1.037,
+      "overall_score": 1.107,
       "confidence": "medium",
       "confidence_value": 0.59,
       "dimensions": {
@@ -573,7 +573,7 @@
         "infrastructure": "normal"
       },
       "dimension_scores": {
-        "political": 1.897,
+        "political": 2.013,
         "military": 0.0,
         "policing": 0.0,
         "migration": 0.0,
@@ -583,8 +583,8 @@
       "drivers": [
         "unknown"
       ],
-      "incident_count": 60,
-      "recent_incident_count": 6,
+      "incident_count": 62,
+      "recent_incident_count": 8,
       "top_incidents": [
         {
           "time": "2026-12-29T00:00:00Z",
@@ -599,6 +599,26 @@
         {
           "time": "2026-12-29T00:00:00Z",
           "title": "Kosovo",
+          "event_type": "unknown",
+          "score": 0.178,
+          "source": "GDELT",
+          "dimensions": [
+            "political"
+          ]
+        },
+        {
+          "time": "2026-12-29T00:00:00Z",
+          "title": "Kosovo",
+          "event_type": "unknown",
+          "score": 0.178,
+          "source": "GDELT",
+          "dimensions": [
+            "political"
+          ]
+        },
+        {
+          "time": "2026-12-29T00:00:00Z",
+          "title": "Rahovec, Opstina Orahovac, Kosovo",
           "event_type": "unknown",
           "score": 0.178,
           "source": "GDELT",
@@ -615,33 +635,13 @@
           "dimensions": [
             "political"
           ]
-        },
-        {
-          "time": "2026-12-28T00:00:00Z",
-          "title": "Kosovo",
-          "event_type": "unknown",
-          "score": 0.125,
-          "source": "GDELT",
-          "dimensions": [
-            "political"
-          ]
-        },
-        {
-          "time": "2026-12-28T00:00:00Z",
-          "title": "Istog, Istog, Kosovo",
-          "event_type": "unknown",
-          "score": 0.125,
-          "source": "GDELT",
-          "dimensions": [
-            "political"
-          ]
         }
       ]
     },
     {
       "country": "Croatia",
       "overall": "elevated",
-      "overall_score": 0.807,
+      "overall_score": 0.852,
       "confidence": "medium",
       "confidence_value": 0.59,
       "dimensions": {
@@ -653,7 +653,7 @@
         "infrastructure": "normal"
       },
       "dimension_scores": {
-        "political": 1.505,
+        "political": 1.583,
         "military": 0.0,
         "policing": 0.0,
         "migration": 0.0,
@@ -663,9 +663,19 @@
       "drivers": [
         "unknown"
       ],
-      "incident_count": 35,
-      "recent_incident_count": 5,
+      "incident_count": 36,
+      "recent_incident_count": 6,
       "top_incidents": [
+        {
+          "time": "2026-12-29T00:00:00Z",
+          "title": "Croatia",
+          "event_type": "unknown",
+          "score": 0.178,
+          "source": "GDELT",
+          "dimensions": [
+            "political"
+          ]
+        },
         {
           "time": "2026-12-29T00:00:00Z",
           "title": "Croatia",
@@ -705,23 +715,13 @@
           "dimensions": [
             "political"
           ]
-        },
-        {
-          "time": "2026-12-28T00:00:00Z",
-          "title": "Croatia",
-          "event_type": "unknown",
-          "score": 0.125,
-          "source": "GDELT",
-          "dimensions": [
-            "political"
-          ]
         }
       ]
     },
     {
       "country": "Moldova",
       "overall": "elevated",
-      "overall_score": 0.799,
+      "overall_score": 0.845,
       "confidence": "medium",
       "confidence_value": 0.59,
       "dimensions": {
@@ -733,7 +733,7 @@
         "infrastructure": "normal"
       },
       "dimension_scores": {
-        "political": 1.492,
+        "political": 1.57,
         "military": 0.0,
         "policing": 0.0,
         "migration": 0.0,
@@ -743,8 +743,8 @@
       "drivers": [
         "unknown"
       ],
-      "incident_count": 41,
-      "recent_incident_count": 5,
+      "incident_count": 42,
+      "recent_incident_count": 6,
       "top_incidents": [
         {
           "time": "2026-12-29T00:00:00Z",
@@ -757,10 +757,10 @@
           ]
         },
         {
-          "time": "2026-12-28T00:00:00Z",
-          "title": "Moldova",
+          "time": "2026-12-29T00:00:00Z",
+          "title": "Transnistria, Moldova (general), Moldova",
           "event_type": "unknown",
-          "score": 0.125,
+          "score": 0.178,
           "source": "GDELT",
           "dimensions": [
             "political"
@@ -801,9 +801,9 @@
     {
       "country": "Slovenia",
       "overall": "elevated",
-      "overall_score": 0.73,
+      "overall_score": 0.719,
       "confidence": "medium",
-      "confidence_value": 0.595,
+      "confidence_value": 0.59,
       "dimensions": {
         "political": "elevated",
         "military": "normal",
@@ -813,9 +813,9 @@
         "infrastructure": "normal"
       },
       "dimension_scores": {
-        "political": 1.361,
+        "political": 1.351,
         "military": 0.0,
-        "policing": 0.02,
+        "policing": 0.0,
         "migration": 0.0,
         "social": 0.0,
         "infrastructure": 0.0
@@ -823,8 +823,8 @@
       "drivers": [
         "unknown"
       ],
-      "incident_count": 35,
-      "recent_incident_count": 5,
+      "incident_count": 34,
+      "recent_incident_count": 4,
       "top_incidents": [
         {
           "time": "2026-12-29T00:00:00Z",
@@ -869,91 +869,6 @@
         {
           "time": "2026-12-27T00:00:00Z",
           "title": "Ljubljana, Slovenia (general), Slovenia",
-          "event_type": "unknown",
-          "score": 0.125,
-          "source": "GDELT",
-          "dimensions": [
-            "political"
-          ]
-        }
-      ]
-    },
-    {
-      "country": "Serbia",
-      "overall": "normal",
-      "overall_score": 0.605,
-      "confidence": "medium",
-      "confidence_value": 0.652,
-      "dimensions": {
-        "political": "normal",
-        "military": "normal",
-        "policing": "normal",
-        "migration": "normal",
-        "social": "normal",
-        "infrastructure": "normal"
-      },
-      "dimension_scores": {
-        "political": 1.008,
-        "military": 0.052,
-        "policing": 0.042,
-        "migration": 0.042,
-        "social": 0.091,
-        "infrastructure": 0.01
-      },
-      "drivers": [
-        "unknown",
-        "protest"
-      ],
-      "incident_count": 19,
-      "recent_incident_count": 7,
-      "top_incidents": [
-        {
-          "time": "2026-12-29T06:40:41Z",
-          "title": "Tuesday briefing: What happened in Cuba, and what comes next?",
-          "event_type": "protest",
-          "score": 0.211,
-          "source": "RSS",
-          "dimensions": [
-            "political",
-            "military",
-            "policing",
-            "migration",
-            "social"
-          ]
-        },
-        {
-          "time": "2026-12-28T00:00:00Z",
-          "title": "Ivica, , Serbia",
-          "event_type": "unknown",
-          "score": 0.125,
-          "source": "GDELT",
-          "dimensions": [
-            "political"
-          ]
-        },
-        {
-          "time": "2026-12-28T00:00:00Z",
-          "title": "Ivica, , Serbia",
-          "event_type": "unknown",
-          "score": 0.125,
-          "source": "GDELT",
-          "dimensions": [
-            "political"
-          ]
-        },
-        {
-          "time": "2026-12-28T00:00:00Z",
-          "title": "Ivica, , Serbia",
-          "event_type": "unknown",
-          "score": 0.125,
-          "source": "GDELT",
-          "dimensions": [
-            "political"
-          ]
-        },
-        {
-          "time": "2026-12-27T00:00:00Z",
-          "title": "Ivica, , Serbia",
           "event_type": "unknown",
           "score": 0.125,
           "source": "GDELT",
@@ -966,9 +881,9 @@
     {
       "country": "Montenegro",
       "overall": "normal",
-      "overall_score": 0.494,
+      "overall_score": 0.701,
       "confidence": "medium",
-      "confidence_value": 0.631,
+      "confidence_value": 0.658,
       "dimensions": {
         "political": "normal",
         "military": "normal",
@@ -978,21 +893,45 @@
         "infrastructure": "normal"
       },
       "dimension_scores": {
-        "political": 0.816,
-        "military": 0.027,
-        "policing": 0.019,
+        "political": 0.886,
+        "military": 0.247,
+        "policing": 0.0,
         "migration": 0.0,
-        "social": 0.105,
-        "infrastructure": 0.046
+        "social": 0.317,
+        "infrastructure": 0.15
       },
       "drivers": [
         "unknown",
-        "protest",
-        "deescalation"
+        "explosion",
+        "shooting"
       ],
-      "incident_count": 22,
+      "incident_count": 23,
       "recent_incident_count": 5,
       "top_incidents": [
+        {
+          "time": "2026-12-29T13:00:54Z",
+          "title": "Misinformation quickly circulates online in hours after US attack on Cuba",
+          "event_type": "explosion",
+          "score": 0.385,
+          "source": "RSS",
+          "dimensions": [
+            "military",
+            "social",
+            "infrastructure"
+          ]
+        },
+        {
+          "time": "2026-12-29T16:58:14Z",
+          "title": "Number of Palestinians killed in Gaza passes 75,000 as girl, 10, is latest victim",
+          "event_type": "shooting",
+          "score": 0.317,
+          "source": "RSS",
+          "dimensions": [
+            "political",
+            "military",
+            "social"
+          ]
+        },
         {
           "time": "2026-12-29T00:00:00Z",
           "title": "Balkan, Montenegro (general), Montenegro",
@@ -1022,35 +961,15 @@
           "dimensions": [
             "political"
           ]
-        },
-        {
-          "time": "2026-12-27T18:09:21Z",
-          "title": "Scene cut from Bollywood blockbuster after protests from Hindu nationalists",
-          "event_type": "protest",
-          "score": 0.108,
-          "source": "RSS",
-          "dimensions": [
-            "social"
-          ]
-        },
-        {
-          "time": "2026-12-26T00:00:00Z",
-          "title": "Montenegro",
-          "event_type": "unknown",
-          "score": 0.063,
-          "source": "GDELT",
-          "dimensions": [
-            "political"
-          ]
         }
       ]
     },
     {
       "country": "Bosnia and Herzegovina",
       "overall": "normal",
-      "overall_score": 0.453,
+      "overall_score": 0.576,
       "confidence": "medium",
-      "confidence_value": 0.55,
+      "confidence_value": 0.59,
       "dimensions": {
         "political": "normal",
         "military": "normal",
@@ -1060,7 +979,7 @@
         "infrastructure": "normal"
       },
       "dimension_scores": {
-        "political": 0.871,
+        "political": 1.095,
         "military": 0.0,
         "policing": 0.0,
         "migration": 0.0,
@@ -1070,9 +989,29 @@
       "drivers": [
         "unknown"
       ],
-      "incident_count": 20,
-      "recent_incident_count": 1,
+      "incident_count": 22,
+      "recent_incident_count": 3,
       "top_incidents": [
+        {
+          "time": "2026-12-29T00:00:00Z",
+          "title": "Sarajevo, Federation of Bosnia and Herzegovina, Bosnia-Herzegovina",
+          "event_type": "unknown",
+          "score": 0.182,
+          "source": "GDELT",
+          "dimensions": [
+            "political"
+          ]
+        },
+        {
+          "time": "2026-12-29T00:00:00Z",
+          "title": "Bosnia-Herzegovina",
+          "event_type": "unknown",
+          "score": 0.182,
+          "source": "GDELT",
+          "dimensions": [
+            "political"
+          ]
+        },
         {
           "time": "2026-12-28T00:00:00Z",
           "title": "Republika Srpska, Republika Srpska, Bosnia-Herzegovina",
@@ -1102,22 +1041,82 @@
           "dimensions": [
             "political"
           ]
-        },
+        }
+      ]
+    },
+    {
+      "country": "Serbia",
+      "overall": "normal",
+      "overall_score": 0.524,
+      "confidence": "medium",
+      "confidence_value": 0.624,
+      "dimensions": {
+        "political": "normal",
+        "military": "normal",
+        "policing": "normal",
+        "migration": "normal",
+        "social": "normal",
+        "infrastructure": "normal"
+      },
+      "dimension_scores": {
+        "political": 0.976,
+        "military": 0.0,
+        "policing": 0.0,
+        "migration": 0.0,
+        "social": 0.04,
+        "infrastructure": 0.0
+      },
+      "drivers": [
+        "unknown"
+      ],
+      "incident_count": 17,
+      "recent_incident_count": 5,
+      "top_incidents": [
         {
-          "time": "2026-12-26T00:00:00Z",
-          "title": "Sarajevo, Federation of Bosnia and Herzegovina, Bosnia-Herzegovina",
+          "time": "2026-12-28T00:00:00Z",
+          "title": "Ivica, , Serbia",
           "event_type": "unknown",
-          "score": 0.064,
+          "score": 0.125,
           "source": "GDELT",
           "dimensions": [
             "political"
           ]
         },
         {
-          "time": "2026-12-26T00:00:00Z",
-          "title": "Sarajevo, Federation of Bosnia and Herzegovina, Bosnia-Herzegovina",
+          "time": "2026-12-28T00:00:00Z",
+          "title": "Ivica, , Serbia",
           "event_type": "unknown",
-          "score": 0.064,
+          "score": 0.125,
+          "source": "GDELT",
+          "dimensions": [
+            "political"
+          ]
+        },
+        {
+          "time": "2026-12-28T00:00:00Z",
+          "title": "Ivica, , Serbia",
+          "event_type": "unknown",
+          "score": 0.125,
+          "source": "GDELT",
+          "dimensions": [
+            "political"
+          ]
+        },
+        {
+          "time": "2026-12-27T00:00:00Z",
+          "title": "Ivica, , Serbia",
+          "event_type": "unknown",
+          "score": 0.125,
+          "source": "GDELT",
+          "dimensions": [
+            "political"
+          ]
+        },
+        {
+          "time": "2026-12-27T00:00:00Z",
+          "title": "Ivica, , Serbia",
+          "event_type": "unknown",
+          "score": 0.125,
           "source": "GDELT",
           "dimensions": [
             "political"
@@ -1167,7 +1166,7 @@
     }
   ],
   "stats": {
-    "incident_count": 889,
+    "incident_count": 912,
     "country_count": 14,
     "active_country_count": 14,
     "rss_story_count_raw": 123
